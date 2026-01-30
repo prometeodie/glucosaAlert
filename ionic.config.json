@@ -1,0 +1,7 @@
+{
+  "name": "glucosa-alert",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
