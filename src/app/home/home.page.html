@@ -1,20 +1,31 @@
-<ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
-  </ion-toolbar>
-</ion-header>
+<div class="page">
+  <div class="container">
+    <h1>🔔 Glucosa Alert</h1>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+    <div class="card">
+      <h2>Control de Alarma</h2>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+      <div class="switch-container">
+        <label class="switch">
+          <input
+            type="checkbox"
+            [checked]="enabled"
+            (change)="toggleAlarm($event)"
+          >
+          <span class="slider"></span>
+        </label>
+        <span class="label">{{ enabled ? 'ACTIVA' : 'INACTIVA' }}</span>
+      </div>
+
+      <p class="status">
+        {{ enabled ? '✅ La alarma sonará ante alertas de glucosa' : '⏸️ La alarma está desactivada' }}
+      </p>
+
+      <div class="instructions">
+        <p>📱 Escucha notificaciones de LibreLink</p>
+        <p>🔔 Detecta "glucosa baja" y "glucosa alta"</p>
+        <p>⚙️ Asegúrate de activar los permisos de notificación</p>
+      </div>
+    </div>
   </div>
-</ion-content>
+</div>

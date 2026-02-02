@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://apache.org/cordova/ns/plugins/1.0"
+        id="cordova-plugin-glucosa-alert"
+        version="1.0.0">
+
+    <name>GlucoseAlert</name>
+    <description>Plugin para controlar alarmas de glucosa</description>
+    <license>MIT</license>
+    <keywords>cordova,glucose,alarm,librelink</keywords>
+
+    <js-module name="GlucoseAlert" src="www/GlucoseAlert.js">
+        <clobbers target="cordova.plugins.GlucoseAlert" />
+    </js-module>
+
+    <!-- Plataforma Android -->
+    <platform name="android">
+        <config-file target="config.xml" parent="/*">
+            <feature name="GlucoseAlert">
+                <param name="android-package" value="io.ionic.starter.GlucoseAlert" />
+            </feature>
+        </config-file>
+
+        <source-file src="src/android/GlucoseAlert.java"
+                     target-dir="src/io/ionic/starter" />
+    </platform>
+
+</plugin>
